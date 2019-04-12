@@ -9,7 +9,7 @@ Con fines de realizar una evaluacion tecnica de conocimientos en Jenkins de se e
 > 4.	Esperar el resultado del análisis de SonarQube y solo continuar si el “Quality Gate” es success
 > 5.	Utilizar NodeJS Versión 8 y compilar el código usando los script definidos en “npm”
 > 6.	Hacer un deploy del código por FTP con los siguientes datos:
-> 	*	Username: `jenkins@codilabs.com`
-> 	*	Password: `Jenkins01`
-> 	*	Host: `codilabs.com`
-> 	*	Port: `21`
+>	*	Username: `jenkins@codilabs.com`
+>	*	Password: `Jenkins01`
+>	*	Host: `codilabs.com`
+>	*	Port: `21`
