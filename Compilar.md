@@ -1,4 +1,3 @@
-## Como compilar?
 Para realizar la compilación de este proyecto en se deben de ejecutar los siguientes pasos:
 > 1. Realizar la instalación de los modulos NPM `$ npm install`
 > 2. Ejecutar el angular cli local:
