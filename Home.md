@@ -3,7 +3,7 @@
 Con fines de realizar una evaluacion tecnica de conocimientos en Jenkins de se esta pidiendo que realice la siguiente prueba.
 
 > Preparar un Script Pipeline en Jenkins que realice los siguiente pasos tal cual están mencionados
-> 1.	Recibir un “Git Parameter” con la rama “master” por default y descargar el siguiente código fuente de GitHub (no > > hacer un Fork) -> https://github.com/NagatoHvirtual/angularTestJenkins
+> 1.	Recibir un “Git Parameter” con la rama “master” por default y descargar el siguiente código fuente de GitHub (no hacer un Fork) -> https://github.com/NagatoHvirtual/angularTestJenkins
 > 2.	Instalar los modulos NodeJS requeridos para la compilación y funcionamiento del proyecto
 > 3.	Realizar un análisis de código con SonarQube
 > 4.	Esperar el resultado del análisis de SonarQube y solo continuar si el “Quality Gate” es success
